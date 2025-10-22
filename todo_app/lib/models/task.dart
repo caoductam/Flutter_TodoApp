@@ -1,25 +1,3 @@
-// class Task {
-//   String id;
-//   String title;
-//   bool isCompleted;
-
-//   Task({required this.id, required this.title, this.isCompleted = false});
-
-//   // Chuyển Task thành Map để lưu vào local storage
-//   Map<String, dynamic> toJson() {
-//     return {'id': id, 'title': title, 'isCompleted': isCompleted};
-//   }
-
-//   // Tạo Task từ Map
-//   factory Task.fromJson(Map<String, dynamic> json) {
-//     return Task(
-//       id: json['id'],
-//       title: json['title'],
-//       isCompleted: json['isCompleted'],
-//     );
-//   }
-// }
-
 import 'package:flutter/material.dart';
 
 class Task {
